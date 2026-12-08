@@ -16,9 +16,6 @@ Kolmapäeval toimus meie koolis koostööpäev, mille teemaks oli vaimne tervis.
 
 # Vilistlaspäeva kokkuvõte
 
-**Autor:** [sinu nimi]
-**Kuupäev:** [vilistlaspäeva kuupäev]
-**Õppeaine:** Mina ja ühiskond
 
 ## Sissejuhatus
 
@@ -26,15 +23,6 @@ Vilistlaspäeval külastasid meie kooli mitu endist õpilast, kes töötavad tä
 IT-valdkonnas. Kuigi kõik tegutsevad infotehnoloogias, töötavad nad erinevates
 ettevõtetes ja erinevatel ametikohtadel. Seetõttu sain ühe päevaga ülevaate
 sellest, kui mitmekesised on IT-valdkonna karjäärivõimalused.
-
-## Kes külla tulid
-
-| Vilistlane | Töökoht | Ametikoht |
-|------------|---------|-----------|
-| [nimi] | [ettevõte] | [nt tarkvaraarendaja] |
-| [nimi] | [ettevõte] | [nt süsteemiadministraator] |
-| [nimi] | [ettevõte] | [nt testija] |
-| [nimi] | [ettevõte] | [nt andmeanalüütik] |
 
 ## Mida ma teada sain
 
@@ -52,16 +40,10 @@ Vilistlased tõid välja, et IT-s on olulised nii tehnilised oskused ([nt
 programmeerimiskeeled, GitHub, andmebaasid]) kui ka üldoskused (meeskonnatöö,
 suhtlemine, pidev õppimine).
 
-### Nõuanded õpilastele
-- [nõuanne 1]
-- [nõuanne 2]
-- [nõuanne 3]
 
 ## Mida ma õppisin ja mis mulle meelde jäi
 
-Kõige huvitavam oli minu jaoks [mis sind kõige rohkem huvitas]. Sain aru, et
-[mida sa ise järeldasid, nt et IT-s on palju erinevaid teid ja kõik ei alga
-sama moodi].
+Kõige huvitavam oli minu jaoks see kui palju erinevaid töö valikuid sul on pärast haapsalu kutsehariduskeskuse lõpetamise, ja et sellest haridusest piisab et IT-valdkonda tööle saada ja sa ei pea kohe ülikooli minema. Sain aru, et praktika ja töökogemus on väga tähtis.
 
 ## Kokkuvõte
 
