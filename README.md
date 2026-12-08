@@ -13,3 +13,58 @@ Töötukassa loengus rääkis karjäärinõustaja Heidi Liivlaid tööturust, mu
 Vaimse tervise päev
 
 Kolmapäeval toimus meie koolis koostööpäev, mille teemaks oli vaimne tervis. Päeva jooksul kuulasime erinevaid loenguid ja saime uusi teadmisi. Esinejad rääkisid huvitavatest teemadest ning jagasid kasulikke mõtteid. Mõned teemad olid päris huvitavad, kuid kuus tundi järjest kuulata oli üsna väsitav. Vahepeal oli raske keskenduda ja mõtted läksid mujale. Õnneks sai sõbrannadega ka natuke nalja teha ja aega lõbusamalt veeta. Üldiselt oli päev rahulik ja midagi väga erilist ei juhtunud. Arvan, et vaimse tervise teemal rääkimine on oluline, sest see aitab meil ennast ja teisi paremini mõista. Samas võiksid sellised päevad sisaldada rohkem praktilisi tegevusi ja vähem pikka kuulamist. Kokkuvõttes oli tore päev ning jään huviga ootama järgmist koostööpäeva. 
+
+# Vilistlaspäeva kokkuvõte
+
+**Autor:** [sinu nimi]
+**Kuupäev:** [vilistlaspäeva kuupäev]
+**Õppeaine:** Mina ja ühiskond
+
+## Sissejuhatus
+
+Vilistlaspäeval külastasid meie kooli mitu endist õpilast, kes töötavad täna
+IT-valdkonnas. Kuigi kõik tegutsevad infotehnoloogias, töötavad nad erinevates
+ettevõtetes ja erinevatel ametikohtadel. Seetõttu sain ühe päevaga ülevaate
+sellest, kui mitmekesised on IT-valdkonna karjäärivõimalused.
+
+## Kes külla tulid
+
+| Vilistlane | Töökoht | Ametikoht |
+|------------|---------|-----------|
+| [nimi] | [ettevõte] | [nt tarkvaraarendaja] |
+| [nimi] | [ettevõte] | [nt süsteemiadministraator] |
+| [nimi] | [ettevõte] | [nt testija] |
+| [nimi] | [ettevõte] | [nt andmeanalüütik] |
+
+## Mida ma teada sain
+
+### Erinevad töökohad ja rollid
+Vilistlased näitasid, et IT-s ei tähenda töö ainult programmeerimist. Ametikohti
+on palju: [arendus, testimine, IT-tugi, võrgud, andmeanalüüs, turvalisus jne].
+Iga vilistlane kirjeldas oma tavalist tööpäeva: [lisa, mida nad igapäevaselt teevad].
+
+### Kuidas nad sinna jõudsid
+Vilistlaste teed olid erinevad. [Lisa, kes kus õppis, kas läks edasi ülikooli
+või kutsekooli, kas alustas praktikast jne.]
+
+### Vajalikud oskused
+Vilistlased tõid välja, et IT-s on olulised nii tehnilised oskused ([nt
+programmeerimiskeeled, GitHub, andmebaasid]) kui ka üldoskused (meeskonnatöö,
+suhtlemine, pidev õppimine).
+
+### Nõuanded õpilastele
+- [nõuanne 1]
+- [nõuanne 2]
+- [nõuanne 3]
+
+## Mida ma õppisin ja mis mulle meelde jäi
+
+Kõige huvitavam oli minu jaoks [mis sind kõige rohkem huvitas]. Sain aru, et
+[mida sa ise järeldasid, nt et IT-s on palju erinevaid teid ja kõik ei alga
+sama moodi].
+
+## Kokkuvõte
+
+Vilistlaspäev oli kasulik, sest sain tõelisi näiteid sellest, kus ja kuidas
+IT-valdkonnas töötada. See aitab mul paremini mõelda, millist suunda ma ise
+tulevikus tahan valida.
